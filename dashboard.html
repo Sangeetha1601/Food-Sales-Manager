@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>Food Sales Manager</h1>
+<h3 id="billCounter"></h3>
+
+<h2>Create Bill</h2>
+
+<input type="text"
+id="customer"
+placeholder="Customer Name">
+
+<div id="items"></div>
+
+<button onclick="addItem()">
+Add Food Item
+</button>
+
+<br><br>
+
+<label>GST %</label>
+
+<input
+type="number"
+id="gst"
+value="5">
+
+<br><br>
+
+<h2>Bill Preview</h2>
+
+<div id="preview"
+style="
+background:white;
+padding:15px;
+border:1px solid #ccc;
+border-radius:8px;
+margin-bottom:20px;
+">
+No bill generated
+</div>
+
+<button onclick="previewBill()">
+Preview Bill
+</button>
+
+<br><br>
+
+<button onclick="saveBill()">
+Save Bill
+</button>
+<input
+type="text"
+id="search"
+placeholder="Search Customer">
+
+<button onclick="searchBills()">
+Search
+</button>
+
+<button onclick="loadBills()">
+Show All Bills
+</button>
+
+<button onclick="clearBills()">
+Clear All Bills
+</button>
+
+<h2>Today's Summary</h2>
+
+<div id="summary"
+style="
+background:#e8f5e9;
+padding:15px;
+margin-bottom:20px;
+border-radius:8px;
+">
+</div>
+<button onclick="exportBills()">
+Export to Excel
+</button>
+
+<br><br>
+
+<input
+type="date"
+id="reportDate">
+
+<button onclick="filterByDate()">
+View Daily Report
+</button>
+
+<button onclick="printBill()">
+Print Invoice
+</button>       
+
+<button onclick="toggleDarkMode()">
+Dark Mode
+</button>
+
+<div class="cards">
+
+<div class="card">
+<h3 id="totalBills">0</h3>
+<p>Total Bills</p>
+</div>
+
+<div class="card">
+<h3 id="totalSales">₹0</h3>
+<p>Total Sales</p>
+</div>
+
+<div class="card">
+<h3 id="totalGST">₹0</h3>
+<p>Total GST</p>
+</div>
+
+</div>
+
+<h2>Bill History</h2>
+
+<div id="history"></div>
+
+<script src="dashboard.js"></script>
+
+</body>
+</html>
